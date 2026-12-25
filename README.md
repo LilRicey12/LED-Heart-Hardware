@@ -2,11 +2,13 @@
 
 A heart-shaped LED display designed and constructed using hardware timing and digital logic, without a programmable microcontroller in the finished circuit. This project was my first major electronics portfolio project, taking an idea from component research and breadboard experiments to a working, hand-soldered perfboard assembly.
 
-**Project status:** Electrical assembly complete and operational. Enclosure and final project closeout remain outstanding.
+**Project status:** Closed on December 25, 2026. Electrical assembly complete and operational; final enclosure intentionally left unfinished.
 
 **Development period:** August 2026; documentation closeout December 2026.
 
-![Completed LED heart circuit](images/final/Final%20Build%20Photo%2015%20%28Circuit%20Complete%2C%20Angle%201%29.jpeg)
+![Completed LED heart circuit](media/final/Final%20Build%20Photo%2015%20%28Circuit%20Complete%2C%20Angle%201%29.jpeg)
+
+[Watch the completed circuit demonstration (.mov)](media/final/Final%20Build%20Video%203%20%28Complete%20Circuit%2C%20Angle%201%29.mov)
 
 ## Project Overview
 
@@ -45,9 +47,9 @@ The complete circuit was assembled on breadboards to evaluate timing, LED sequen
 
 The breadboard prototype was reported to operate correctly during an approximately two-hour run.
 
-![Complete breadboard prototype](images/breadboard/Breadboard%20Photo%204%20%28Final%20Angle%201%29.jpeg)
+![Complete breadboard prototype](media/breadboard/Breadboard%20Photo%204%20%28Final%20Angle%201%29.jpeg)
 
-[Full breadboard photo collection](images/breadboard/) · [Prototype session log](session-logs/session_010-2026_08_16..md)
+[Full breadboard media collection](media/breadboard/) · [Prototype session log](session-logs/session_010-2026_08_16..md)
 
 ### 3. Circuit and perfboard design
 
@@ -69,9 +71,9 @@ During construction, the originally planned power and ground rails were inadvert
 
 The photographs below document the physical implementation, including the as-built wiring. The planned layout and schematic are retained as design records and should not be assumed to reproduce every construction-time wiring change exactly.
 
-![Soldered underside during construction](images/construction/Final%20Build%20Photo%2011%20%28Backside%20IC%2C%20Angle%201%29.jpeg)
+![Soldered underside during construction](media/construction/Final%20Build%20Photo%2011%20%28Backside%20IC%2C%20Angle%201%29.jpeg)
 
-[Construction photographs](images/construction/) · [Final build photographs](images/final/) · [Build session 013](session-logs/session_013-2026_08_18.md) · [Build session 014](session-logs/session_014-2026_08_19.md)
+[Construction photographs](media/construction/) · [Final build photographs](media/final/) · [Build session 013](session-logs/session_013-2026_08_18.md) · [Build session 014](session-logs/session_014-2026_08_19.md)
 
 ## Testing and Results
 
@@ -83,7 +85,8 @@ The photographs below document the physical implementation, including the as-bui
 | Timing and fade component selection | Evaluated by swapping component values and observing behaviour |
 | Permanent perfboard assembly | Reported electrically functional in session 014 |
 | Battery and power switch | Installed in session 014 |
-| Enclosure and final validation | Not yet documented as complete |
+| Enclosure | Left unfinished at project closeout |
+| Formal final validation | Not performed or documented as complete |
 
 These are recorded functional observations, not a claim of formal reliability qualification. No final quantified endurance, thermal or current measurements are presented here.
 
@@ -106,12 +109,12 @@ The detailed troubleshooting history and design decisions remain in the original
 | [`design/schematics/`](design/schematics/) | KiCad schematics, revisions and schematic images |
 | [`design/perfboard-layout/`](design/perfboard-layout/) | Breadboard layout and permanent construction planning files |
 | [`testing/experiments/`](testing/experiments/) | Component experiments and supporting test code |
-| [`images/breadboard/`](images/breadboard/) | Component experiments and integrated prototype photographs |
-| [`images/construction/`](images/construction/) | Progressive permanent assembly photographs |
-| [`images/final/`](images/final/) | Completed circuit and as-built photographs |
+| [`media/breadboard/`](media/breadboard/) | Component experiments and integrated prototype photos and videos |
+| [`media/construction/`](media/construction/) | Progressive permanent assembly photos and videos |
+| [`media/final/`](media/final/) | Completed circuit, as-built photographs and demonstration videos |
 | [`session-logs/`](session-logs/) | Development history, decisions, failures and troubleshooting |
 
-See the [project brief](docs/project-brief.md) for the original requirements and closeout status.
+See the [project brief](docs/project-brief.md) for the original requirements and closeout status, and [session 015](session-logs/session_015-2026_12_25.md) for the final closeout log.
 
 ## Final Notes and Reflections
 
