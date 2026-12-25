@@ -27,7 +27,7 @@ The implemented electrical system consists of:
 5. Heart-shaped LED arrangement
 6. Permanent soldered perfboard construction
 
-An enclosure or mounting structure was planned but is not documented as complete.
+An enclosure or mounting structure was planned but intentionally left unfinished at project closeout.
 
 ## Primary Requirements
 
@@ -66,9 +66,9 @@ The original success criteria are retained below to distinguish intended outcome
 | Circuit starts reliably when powered | Powered functional tests reported; repeated startup testing not documented |
 | No components overheat during extended operation | Breadboard operation reported for approximately two hours; no formal thermal validation documented |
 | Soldered assembly passes continuity and functional testing | Electrical operation reported; comprehensive continuity test record not established here |
-| Enclosure protects and conceals the electronics | Not documented as complete |
-| Final appearance suitable for portfolio presentation | Completed circuit photographs available; enclosure remains outstanding |
-| Design process, failures, revisions, and results documented | Research, experiments, schematics, photographs and 14 development logs available; final reflections and session log pending |
+| Enclosure protects and conceals the electronics | Not met; enclosure left unfinished at closeout |
+| Final appearance suitable for portfolio presentation | Completed circuit photographs and videos available; enclosure omitted from the final project scope |
+| Design process, failures, revisions, and results documented | Research, experiments, schematics, media, 15 session logs and final author reflections documented |
 
 ## Development Stages
 
@@ -84,8 +84,8 @@ The original success criteria are retained below to distinguish intended outcome
 | 8. Plan perfboard layout | Completed as design documentation |
 | 9. Assemble and solder permanent circuit | Completed |
 | 10. Test and troubleshoot permanent assembly | Functional operation reported |
-| 11. Build and install enclosure | Outstanding |
-| 12. Perform final validation and portfolio documentation | Documentation closeout in progress; final validation incomplete |
+| 11. Build and install enclosure | Not completed; omitted at closeout |
+| 12. Perform final validation and portfolio documentation | Portfolio documentation complete; formal final validation not completed |
 
 ## Design Evolution
 
@@ -95,11 +95,11 @@ The final construction also required adjustments to wiring around the ICs follow
 
 ## Current Status
 
-**Electrical build complete; documentation closeout in progress.**
+**Project closed on December 25, 2026; electrical build and documentation complete.**
 
-The permanent LED heart circuit was reported working on August 19, 2026, including the installed battery supply and switch. The project includes component research, six documented experiments, initial and final schematics, perfboard planning files, construction photographs and final circuit photographs.
+The permanent LED heart circuit was reported working on August 19, 2026, including the installed battery supply and switch. The project includes component research, six documented experiments, initial and final schematics, perfboard planning files, construction photographs and videos, final circuit media, 15 session logs and final personal reflections.
 
-Enclosure construction and full final validation have not been documented as complete. The final author-written session log and reflections will close out this phase of the project without implying that these outstanding requirements have been met.
+The project was closed at the author's chosen completion standard, with the functional electrical assembly complete and the enclosure left unfinished. Formal final validation is not claimed. The [final session log](../session-logs/session_015-2026_12_25.md) and [personal reflections](../README.md#final-notes-and-reflections) record the closeout decision.
 
 ## Supporting Documentation
 
@@ -109,4 +109,4 @@ Enclosure construction and full final validation have not been documented as com
 * [Perfboard layout](../design/perfboard-layout/)
 * [Experiments](../testing/experiments/)
 * [Session logs](../session-logs/)
-* [Final build and as-built photographs](../images/final/)
+* [Final build media and as-built photographs](../media/final/)
