@@ -115,4 +115,5 @@ See the [project brief](docs/project-brief.md) for the original requirements and
 
 ## Final Notes and Reflections
 
-<!-- Author's final reflections: what I learned, what I would do differently, what I am proud of, and how this project will influence my future projects. Add in your own words. -->
+This was my first time taking something I designed from a concept into something that exists. It was tough, but it made me really understand and love engineering. It took me so long to close this repo as I ended up back in school for my 3rd term. Overall this is a very special project to me and I'm proud that I managed to get through it. My next project is even more ambitious and I will be using lessons I learned from this one to hopefully make it much smoother.
+-Jayden
