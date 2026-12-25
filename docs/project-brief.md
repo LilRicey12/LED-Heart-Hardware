@@ -8,25 +8,26 @@ Hardware-Only Sequential LED Heart
 
 Design and construct a heart-shaped sequential LED display as my first engineering portfolio project.
 
-The project will be built using hardware timing and digital logic rather than a programmable microcontroller. It will demonstrate circuit design, prototyping, testing, troubleshooting, soldering, permanent construction, and technical documentation.
+The project uses hardware timing and digital logic rather than a programmable microcontroller in the finished device. It demonstrates circuit design, prototyping, testing, troubleshooting, soldering, permanent construction, and technical documentation.
 
 ## Intended Outcome
 
-The finished device will display a repeating sequence of orange LEDs arranged in a heart shape.
+The finished device displays a repeating sequence of orange LEDs arranged in a heart shape.
 
-The electronics will be concealed within a clean enclosure or backing structure, while the LEDs remain visible from the front.
+The original intent was to conceal the electronics within a clean enclosure or backing structure while keeping the LEDs visible from the front. During development, the design changed to an exposed perfboard front rather than a wooden faceplate.
 
 ## Core Architecture
 
-The planned system consists of:
+The implemented electrical system consists of:
 
-1. Battery-powered supply
-2. 555 timer configured as an oscillator
+1. Battery-powered supply and physical power switch
+2. NE555 timer configured as an oscillator
 3. CD4017 decade counter
-4. LED output and current-limiting circuitry
+4. LED output, current-limiting and fade circuitry
 5. Heart-shaped LED arrangement
-6. Permanent perfboard construction
-7. Finished enclosure or mounting structure
+6. Permanent soldered perfboard construction
+
+An enclosure or mounting structure was planned but is not documented as complete.
 
 ## Primary Requirements
 
@@ -34,13 +35,13 @@ The planned system consists of:
 * The LEDs must illuminate in a predictable repeating sequence.
 * LED current must remain within safe operating limits.
 * The circuit must operate reliably from the selected power source.
-* The final assembly must conceal most wiring and electronics.
+* The final assembly must conceal most wiring and electronics, subject to the revised exposed-front design.
 * The battery and power switch must remain accessible.
 * The project must be documented throughout development.
 
 ## Design Goals
 
-* Use approximately 20 orange LEDs.
+* Originally use approximately 20 orange LEDs; the final build log records 30 LEDs.
 * Produce a single moving or comet-like lighting sequence.
 * Maintain reasonably consistent LED brightness.
 * Keep the circuit understandable and serviceable.
@@ -50,39 +51,62 @@ The planned system consists of:
 ## Constraints
 
 * This is my first permanent hardware-only electronics project.
-* The circuit will initially be developed using a breadboard.
-* Final construction will likely use perfboard.
-* Component choices may be limited by parts already purchased.
-* The enclosure must be achievable with my current fabrication skills.
+* The circuit was initially developed using a breadboard, with final construction on perfboard.
+* Component choices were limited by available parts and the project deadline.
+* The enclosure must be achievable with my fabrication skills.
 * The circuit should avoid unnecessary complexity.
 
 ## Success Criteria
 
-The project will be considered successful when:
+The original success criteria are retained below to distinguish intended outcomes from documented results.
 
-* The complete LED sequence operates correctly.
-* The circuit starts reliably when powered.
-* No components overheat during extended operation.
-* The soldered assembly passes continuity and functional testing.
-* The enclosure protects and conceals the electronics.
-* The final appearance is clean enough for portfolio presentation.
-* The design process, failures, revisions, and results are documented.
+| Criterion | Closeout status |
+| --- | --- |
+| Complete LED sequence operates correctly | Functional operation reported in session 014 |
+| Circuit starts reliably when powered | Powered functional tests reported; repeated startup testing not documented |
+| No components overheat during extended operation | Breadboard operation reported for approximately two hours; no formal thermal validation documented |
+| Soldered assembly passes continuity and functional testing | Electrical operation reported; comprehensive continuity test record not established here |
+| Enclosure protects and conceals the electronics | Not documented as complete |
+| Final appearance suitable for portfolio presentation | Completed circuit photographs available; enclosure remains outstanding |
+| Design process, failures, revisions, and results documented | Research, experiments, schematics, photographs and 14 development logs available; final reflections and session log pending |
 
-## Planned Development Stages
+## Development Stages
 
-1. Define requirements and desired LED behaviour.
-2. Learn and test the 555 timer circuit.
-3. Learn and test the CD4017 counter.
-4. Test individual LED output stages.
-5. Combine the timing and counter circuits.
-6. Develop the complete breadboard prototype.
-7. Create the final schematic.
-8. Plan the perfboard layout.
-9. Assemble and solder the permanent circuit.
-10. Test and troubleshoot the permanent assembly.
-11. Build and install the enclosure.
-12. Perform final validation and portfolio documentation.
+| Stage | Status |
+| --- | --- |
+| 1. Define requirements and desired LED behaviour | Completed |
+| 2. Learn and test the 555 timer circuit | Completed |
+| 3. Learn and test the CD4017 counter | Completed |
+| 4. Test individual LED output stages | Completed through component and breadboard experiments |
+| 5. Combine timing and counter circuits | Completed |
+| 6. Develop complete breadboard prototype | Completed |
+| 7. Create final schematic | Completed as design documentation |
+| 8. Plan perfboard layout | Completed as design documentation |
+| 9. Assemble and solder permanent circuit | Completed |
+| 10. Test and troubleshoot permanent assembly | Functional operation reported |
+| 11. Build and install enclosure | Outstanding |
+| 12. Perform final validation and portfolio documentation | Documentation closeout in progress; final validation incomplete |
+
+## Design Evolution
+
+The project initially considered a two-counter sequence with a handoff mechanism. Component availability, time constraints and implementation complexity led to a simpler architecture. The integrated breadboard design ultimately used one CD4017 with multiple LEDs per output.
+
+The final construction also required adjustments to wiring around the ICs following an unintended reversal of the planned power and ground rails. These changes were documented in session 013. The physical wiring is represented by the as-built photographs; the retained schematics and perfboard layouts document the planned design and its evolution.
 
 ## Current Status
 
-The project folder structure and documentation system have been created. Circuit development has not yet begun.
+**Electrical build complete; documentation closeout in progress.**
+
+The permanent LED heart circuit was reported working on August 19, 2026, including the installed battery supply and switch. The project includes component research, six documented experiments, initial and final schematics, perfboard planning files, construction photographs and final circuit photographs.
+
+Enclosure construction and full final validation have not been documented as complete. The final author-written session log and reflections will close out this phase of the project without implying that these outstanding requirements have been met.
+
+## Supporting Documentation
+
+* [Project overview and final reflections](../README.md)
+* [Learning notes](Learning-Notes/)
+* [Circuit schematics](../design/schematics/)
+* [Perfboard layout](../design/perfboard-layout/)
+* [Experiments](../testing/experiments/)
+* [Session logs](../session-logs/)
+* [Final build and as-built photographs](../images/final/)
