@@ -1,43 +1,118 @@
 # Hardware-Only Sequential LED Heart
 
-## Project Status
+A heart-shaped LED display designed and constructed using hardware timing and digital logic, without a programmable microcontroller in the finished circuit. This project was my first major electronics portfolio project, taking an idea from component research and breadboard experiments to a working, hand-soldered perfboard assembly.
 
-Final Build
+**Project status:** Electrical assembly complete and operational. Enclosure and final project closeout remain outstanding.
+
+**Development period:** August 2026; documentation closeout December 2026.
+
+![Completed LED heart circuit](images/final/Final%20Build%20Photo%2015%20%28Circuit%20Complete%2C%20Angle%201%29.jpeg)
 
 ## Project Overview
 
-This project involves designing and constructing a heart-shaped sequential LED display using hardware timing and digital logic rather than a programmable microcontroller.
+The objective was to create a repeating, comet-like LED sequence around a heart-shaped display using hardware alone. Rather than implementing the sequence in software, the circuit uses an NE555 timer to generate a clock signal and a CD4017 decade counter to advance the LED sequence. Capacitors, diodes and resistors in the LED output circuitry shape the fading effect.
 
-A 555 timer will generate the clock signal, and a CD4017 decade counter will control the LED sequence. The final circuit will be transferred from a breadboard prototype to permanent construction and installed in a finished enclosure.
+The project emphasizes understanding the components, testing individual subsystems, iterating on the design, and translating a working prototype into a permanent circuit.
 
-## Project Goals
+## System Architecture
 
-* Design a repeating sequential LED effect
-* Build the circuit without a microcontroller
-* Learn how the 555 timer and CD4017 operate
-* Test each circuit subsystem independently
-* Transfer the working design to perfboard
-* Produce a clean and reliable final assembly
-* Document the complete engineering process
+```mermaid
+flowchart LR
+    A[Battery and power switch] --> B[NE555 oscillator]
+    B --> C[CD4017 decade counter]
+    C --> D[LED output and fade circuitry]
+    D --> E[Heart-shaped LED display]
+```
 
-## Planned System
+- **Power:** Battery supply and physical on/off switch.
+- **Timing:** NE555 in astable operation generates the clock signal.
+- **Sequencing:** CD4017 advances its decoded outputs in response to clock pulses.
+- **LED output:** Resistors, diodes and capacitors support current limiting and the fading effect.
+- **Construction:** Permanent soldered perfboard with 30 LEDs, as recorded in the final build log.
 
-Power supply → 555 timer → CD4017 counter → LED output circuitry → Heart-shaped display
+## Design and Development
 
-## Documentation
+### 1. Component research and experiments
 
-This repository will contain:
+The NE555 and CD4017 were studied independently before being integrated into the full circuit. Five timer experiments and one counter experiment are documented, alongside handwritten learning notes. A programmable test signal was used during counter experimentation; the finished display itself does not require a microcontroller.
 
-* Session logs
-* Circuit calculations
-* Schematics and block diagrams
-* Breadboard prototypes
-* Test results
-* Troubleshooting records
-* Perfboard layouts
-* Construction photographs
-* Final portfolio materials
+- [Component learning notes](docs/Learning-Notes/)
+- [Experiment reports and test code](testing/experiments/)
 
-## Current Stage
+### 2. Breadboard prototype
 
-The local project workspace, OneDrive archive, and private GitHub repository have been established. Circuit development has not yet begun.
+The complete circuit was assembled on breadboards to evaluate timing, LED sequencing and the fading effect. Component values were adjusted experimentally. The final breadboard design simplified the initial two-counter concept to a single CD4017 driving multiple LEDs per output.
+
+The breadboard prototype was reported to operate correctly during an approximately two-hour run.
+
+![Complete breadboard prototype](images/breadboard/Breadboard%20Photo%204%20%28Final%20Angle%201%29.jpeg)
+
+[Full breadboard photo collection](images/breadboard/) · [Prototype session log](session-logs/session_010-2026_08_16..md)
+
+### 3. Circuit and perfboard design
+
+The circuit was modeled in KiCad, and the permanent assembly was planned using DIY Layout Creator. The layout separated component placement from wiring and traces to help guide soldering and assembly.
+
+![Final schematic](design/schematics/LED_Hardware_Heart-Final%20Design-Image.png)
+
+[KiCad schematics and revisions](design/schematics/)
+
+![Complete planned perfboard layout](design/perfboard-layout/Perfboard%20Layout%20%28Final%29.png)
+
+[Component layout](design/perfboard-layout/Perfboard%20Layout%20%28Components%29.png) · [Trace layout](design/perfboard-layout/Perfboard%20Layout%20%28Traces%29.png) · [Editable perfboard design files](design/perfboard-layout/)
+
+### 4. Permanent construction
+
+After practicing soldering and building the timer circuit on scrap perfboard, the final assembly was constructed in two major build sessions. These sessions totaled 17.5 hours and involved component placement, power rails, IC sockets, LED output wiring, and installation of the battery and switch.
+
+During construction, the originally planned power and ground rails were inadvertently reversed. The wiring around the ICs was adapted to accommodate the installed rails rather than undoing the entire assembly. A lifted copper pad was also repaired with a wire bridge.
+
+The photographs below document the physical implementation, including the as-built wiring. The planned layout and schematic are retained as design records and should not be assumed to reproduce every construction-time wiring change exactly.
+
+![Soldered underside during construction](images/construction/Final%20Build%20Photo%2011%20%28Backside%20IC%2C%20Angle%201%29.jpeg)
+
+[Construction photographs](images/construction/) · [Final build photographs](images/final/) · [Build session 013](session-logs/session_013-2026_08_18.md) · [Build session 014](session-logs/session_014-2026_08_19.md)
+
+## Testing and Results
+
+| Test or milestone | Documented result |
+| --- | --- |
+| NE555 oscillator | Working in component experiments and soldered practice circuit |
+| CD4017 sequencing | Verified using a discrete LED sequence |
+| Integrated breadboard circuit | Functional; approximately two hours of operation reported |
+| Timing and fade component selection | Evaluated by swapping component values and observing behaviour |
+| Permanent perfboard assembly | Reported electrically functional in session 014 |
+| Battery and power switch | Installed in session 014 |
+| Enclosure and final validation | Not yet documented as complete |
+
+These are recorded functional observations, not a claim of formal reliability qualification. No final quantified endurance, thermal or current measurements are presented here.
+
+## Engineering Challenges
+
+- Understanding the internal operation of the NE555 and CD4017 before integrating them.
+- Revising the sequence architecture to suit available components and the project deadline.
+- Selecting timing and fade components through breadboard testing.
+- Translating a two-dimensional layout into a densely wired, hand-soldered assembly.
+- Troubleshooting polarity, poor connections, a lifted pad and unexpected rail assignments.
+- Recognizing that a multimeter's reading of a rapidly switching signal does not directly describe its waveform.
+
+The detailed troubleshooting history and design decisions remain in the original session logs.
+
+## Repository Structure
+
+| Directory | Contents |
+| --- | --- |
+| [`docs/`](docs/) | Project brief and component learning notes |
+| [`design/schematics/`](design/schematics/) | KiCad schematics, revisions and schematic images |
+| [`design/perfboard-layout/`](design/perfboard-layout/) | Breadboard layout and permanent construction planning files |
+| [`testing/experiments/`](testing/experiments/) | Component experiments and supporting test code |
+| [`images/breadboard/`](images/breadboard/) | Component experiments and integrated prototype photographs |
+| [`images/construction/`](images/construction/) | Progressive permanent assembly photographs |
+| [`images/final/`](images/final/) | Completed circuit and as-built photographs |
+| [`session-logs/`](session-logs/) | Development history, decisions, failures and troubleshooting |
+
+See the [project brief](docs/project-brief.md) for the original requirements and closeout status.
+
+## Final Notes and Reflections
+
+<!-- Author's final reflections: what I learned, what I would do differently, what I am proud of, and how this project will influence my future projects. Add in your own words. -->
