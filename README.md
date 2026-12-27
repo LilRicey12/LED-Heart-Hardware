@@ -30,7 +30,7 @@ flowchart LR
 - **Timing:** NE555 in astable operation generates the clock signal.
 - **Sequencing:** CD4017 advances its decoded outputs in response to clock pulses.
 - **LED output:** Resistors, diodes and capacitors support current limiting and the fading effect.
-- **Construction:** Permanent soldered perfboard with 30 LEDs, as recorded in the final build log.
+- **Construction:** Permanent soldered perfboard with 20 LEDs.
 
 ## Design and Development
 
